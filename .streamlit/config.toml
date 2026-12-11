@@ -1,0 +1,12 @@
+[theme]
+# Ana Arka Plan (Tamamen karanlık/Dark Navy - TradingTerminal Hissi)
+backgroundColor = "#0f172a"
+
+# İkincil Arka Plan (Kartlar, yandaki sidebar paneli, girdi alanları - Daha açık gri ton)
+secondaryBackgroundColor = "#1e293b"
+
+# Metin Rengi (Karşıtlık için uçuk beyaz)
+textColor = "#e2e8f0"
+
+# Ana Odak Rengi (Butonlar ve aktif özellikler için Trading Yeşil)
+primaryColor = "#22c55e"

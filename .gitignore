@@ -1,0 +1,41 @@
+# Credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local application data and documents
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+/chroma_db/
+/hisse/
+
+# Local experiments and generated outputs
+/agent_cikti.md
+/terminal_asistan.py
+/fix_model.py
+/indent.py
+/test_ajan.py
+/test_auth.py
+*.log
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
